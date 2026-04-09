@@ -1,0 +1,90 @@
+
+:root {
+  --color-primary:       #01696f;
+  --color-primary-hover: #0c4e54;
+  --color-bg:            #f7f6f2;
+  --color-surface:       #f9f8f5;
+  --color-border:        #d4d1ca;
+  --color-text:          #28251d;
+  --color-text-muted:    #7a7974;
+
+  --radius-xl:   1rem;
+  --radius-full: 9999px;
+
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);
+  --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+
+body {
+  background-color: var(--color-bg);
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-font-smoothing: antialiased;
+}
+
+.profile-card {
+  width: 340px;
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+
+.card-banner {
+  height: 96px;
+  background: linear-gradient(135deg, #01696f 0%, #4f98a3 100%);
+  position: relative;
+}
+
+.card-banner-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 60%),
+    radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.06) 0%, transparent 50%);
+}
+
+
+.avatar-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-top: -40px;
+  margin-left: 24px;
+}
+
+.avatar-wrapper img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid var(--color-surface);
+  object-fit: cover;
+  display: block;
+}
+
+
+.card-body-inner {
+  padding: 12px 24px 24px;
+}
+
+.card-name {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 2px;
+}
+
+.card-role {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.card-bio {
+  font-size: 0.875rem;
+  color: var(--color-t)
+  }
